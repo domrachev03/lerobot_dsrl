@@ -14,7 +14,7 @@ class TestDSRLConfigDefaults:
         assert cfg.discount == 0.97
         assert cfg.num_critics == 2
         assert cfg.utd_ratio == 20
-        assert cfg.critic_warmup_steps == 4000
+        assert cfg.critic_warmup_steps == 0
 
     def test_noise_bound_positive(self):
         with pytest.raises(ValueError, match="noise_bound"):
